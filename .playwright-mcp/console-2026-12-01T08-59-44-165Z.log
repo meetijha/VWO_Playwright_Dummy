@@ -1,0 +1,15 @@
+[    2821ms] [LOG] %cWARNING! color: red; background: yellow; font-size: 24px; @ https://app.vwo.com/js/init-Pb8Leur3.js:1
+[    2822ms] [LOG] %cThis section is intended for developers only. Do not enter or paste code that you do not understand. If someone told you to copy and paste something, kindly report this to security@wingify.com. font-size: 18px; @ https://app.vwo.com/js/init-Pb8Leur3.js:1
+[    3173ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/login:1
+[    4040ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:1
+[    4052ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:1
+[    4061ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:1
+[    9654ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://app.vwo.com/#/login:1
+[   10487ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://app.vwo.com/js/AppController-KeP3M6m3.js:4825
+[   11254ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/plan/prices:1
+[   11260ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'currentAccount')
+    at https://app.vwo.com/js/AppController-KeP3M6m3.js:3415:2899
+    at https://app.vwo.com/js/vendor-angular-pesKAEiH.js:14:10352
+    at Xi.o [as completeTask] (https://app.vwo.com/js/vendor-angular-pesKAEiH.js:14:8286)
+    at https://app.vwo.com/js/vendor-angular-pesKAEiH.js:4:8382 undefined {tags: Object} @ https://app.vwo.com/js/ngImports-tV7FF36c.js:79
+[   12613ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/access/accounts:1

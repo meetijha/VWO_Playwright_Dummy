@@ -1,0 +1,51 @@
+- generic [ref=e1]:
+  - generic:
+    - main "Setup content"
+  - main "Application main content" [ref=e3]:
+    - generic [ref=e4]: ...
+    - generic [ref=e7]:
+      - generic [ref=e10]:
+        - img "Wingify" [ref=e12]
+        - paragraph [ref=e13]: Sign in to Wingify platform
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - generic [ref=e18] [cursor=pointer]: Email address
+            - textbox "Email address" [active] [ref=e20]:
+              - /placeholder: Enter email ID
+          - listitem [ref=e21]:
+            - generic [ref=e22] [cursor=pointer]: Password
+            - generic [ref=e23]:
+              - textbox "Password" [ref=e24]:
+                - /placeholder: Enter password
+              - button "Toggle password visibility" [ref=e25] [cursor=pointer]
+          - listitem [ref=e26]:
+            - button "Forgot Password?" [ref=e27] [cursor=pointer]
+          - listitem [ref=e28]:
+            - generic [ref=e29]: Remember me
+          - listitem [ref=e32]:
+            - button "Sign in" [ref=e33] [cursor=pointer]
+          - listitem [ref=e35]:
+            - heading "Or" [level=6] [ref=e37]
+          - listitem [ref=e39]:
+            - button "Sign in with Google" [ref=e41] [cursor=pointer]
+          - listitem [ref=e46]:
+            - button "Sign in using SSO" [ref=e47] [cursor=pointer]
+          - listitem [ref=e49]:
+            - button "Sign in with Passkey" [ref=e50] [cursor=pointer]
+          - listitem [ref=e52]:
+            - text: Don't have an account?
+            - link "Start a free trial" [ref=e53] [cursor=pointer]:
+              - /url: "https://{{$root.VWO_DOMAIN.website}}/free-trial/?utm_medium=website&utm_source=login-page&utm_campaign=mof_eg_loginpage"
+          - listitem [ref=e54]:
+            - text: By continuing, you agree to Wingify's
+            - link "Privacy policy" [ref=e55] [cursor=pointer]:
+              - /url: "https://{{$root.VWO_DOMAIN.websiteWingify}}/privacy-policy/?utm_medium=app&utm_source=login-page&utm_campaign=legal_privacy_login"
+            - text: "&"
+            - link "Terms" [ref=e56] [cursor=pointer]:
+              - /url: "https://{{$root.VWO_DOMAIN.websiteWingify}}/terms/?utm_medium=website&utm_source=login-page&utm_campaign=legal_terms_login"
+            - text: .
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - paragraph [ref=e60]: Agentic Experience Optimization Platform
+          - heading "Make every digital experience relevant" [level=1] [ref=e61]: Make everydigital experiencerelevant
+        - img "Wingify-logo" [ref=e62]
