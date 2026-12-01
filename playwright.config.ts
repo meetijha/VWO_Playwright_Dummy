@@ -1,12 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
-
-/**
- * Read environment variables from file.
- * https://github.com/motdotla/dotenv
- */
-// import dotenv from 'dotenv';
-// import path from 'path';
-// dotenv.config({ path: path.resolve(__dirname, '.env') });
+import * as Sentry from '@sentry/node';
+import 'dotenv/config';
 
 /**
  * See https://playwright.dev/docs/test-configuration.
@@ -77,3 +71,12 @@ export default defineConfig({
   //   reuseExistingServer: !process.env.CI,
   // },
 });
+
+Sentry.init({
+  dsn: process.env.SENTRY_DSN,
+  tracesSampleRate: process.env.CI ? 0.1 : 1.0,
+  enableLogs: true,
+  environment: process.env.CI ? 'production' : 'local',
+});
+
+Sentry.logger.info('Playwright test runner initialized');
